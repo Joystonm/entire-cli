@@ -1,0 +1,7 @@
+{
+  "tool_use_id": "call_ed0810ea1bcae28c66bf5402",
+  "agent_id": "a7b8cf4ecc520542e",
+  "subagent_type": "Explore",
+  "task_description": "Trace RedactionRulesUnloaded usage",
+  "started_at": "2026-11-29T01:13:22.4925325+05:30"
+}

@@ -1,0 +1,87 @@
+{
+  "cli_version": "0.13.5",
+  "checkpoint_id": "01M8KXY400GA0HZZ8SF697VNVF",
+  "session_id": "6c2a1ca3-e8f1-4850-b4cb-39fc47b1f6fb",
+  "strategy": "manual-commit",
+  "created_at": "2026-11-29T15:14:22.4214319Z",
+  "branch": "fix/redact-inactive-custom-rules",
+  "checkpoints_count": 6,
+  "save_step_count": 4,
+  "files_touched": [
+    "cmd/entire/cli/explain.go",
+    "cmd/entire/cli/explain_redaction_test.go",
+    "cmd/entire/cli/strategy/checkpoint_push_policy.go",
+    "cmd/entire/cli/strategy/common.go",
+    "cmd/entire/cli/strategy/common_test.go",
+    "cmd/entire/cli/strategy/manual_commit_push.go",
+    "docs/architecture/logging.md",
+    "docs/architecture/sessions-and-checkpoints.md",
+    "docs/development/checkpoint-implementation.md",
+    "docs/security-and-privacy.md",
+    "redact/counts.go",
+    "redact/counts_test.go",
+    "redact/custom.go",
+    "redact/custom_test.go",
+    "redact/testhelpers.go"
+  ],
+  "agent": "Claude Code",
+  "model": "MiniMax-M3.1-Flash-Preview",
+  "turn_id": "3e297a964fe2",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 1490826,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 39898752,
+    "output_tokens": 320111,
+    "api_call_count": 369
+  },
+  "session_token_usage": {
+    "input_tokens": 1490826,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 39898752,
+    "output_tokens": 320111,
+    "api_call_count": 369
+  },
+  "redaction": {
+    "replacements": 278,
+    "layers": {
+      "betterleaks": 200,
+      "connection_string": 1,
+      "credential_key": 0,
+      "credential_value": 37,
+      "credentialed_uri": 7,
+      "entropy": 48,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 5
+    }
+  },
+  "skill_events_version": 1,
+  "skill_events": [
+    {
+      "id": "prompt-skill-claude-code-verify-2026-11-29T11:17:13.6395674Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "verify"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "9070ab2df2b4",
+      "timestamp": "2026-11-29T11:17:13.6395674Z",
+      "native": {
+        "command": "/verify"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/verify",
+        "default_collapsed": true
+      }
+    }
+  ],
+  "session_metrics": {
+    "turn_count": 6
+  }
+}
